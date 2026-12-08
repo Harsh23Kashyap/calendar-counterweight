@@ -1,0 +1,27 @@
+# Calendar sensitivity study — prospective protocol
+
+Version1, fixed before scoring. Question: for specified two-week schedules, can a small number of count-preserving swaps reduce the sharp worst-case contamination of an observed intervention-minus-control mean by bounded time, weekday and carry-over effects?
+
+## Fixed inputs
+
+108 authored contexts: three appendix A.6 schedule structures × four fixed observation masks × three nuisance profiles × three Hamming budgets(0,2,4). Day0 is Monday. Schedules14days, seven intervention assignments: alternating10101010101010; phase11111110000000; dairy10101010110100. These are structural transcriptions, not participant data or prescriptions. Masks: all days; weekdays only; first10days; all except day indices2,7,11. Missing outcomes are fixed beforehand, not outcome-dependent. Interventions still occur on unobserved days and affect lag. Day0 and day13 assignments locked. Preserve seven total intervention days AND original observed intervention count, hence fixed condition counts and independent equal-noise variance factor per context. Empty observed condition is invalid, never silently scored. No random seeds: deterministic finite enumeration.
+
+## Authored model and endpoint
+
+Y_d = alpha + tau*z_d + beta*d + a_(d mod7) + gamma*L_d, d=0..13. L_d is the average of previous1 or3 assignments including unobserved days; pre-day0 history is all0 and the divisor stays1 or3 at the start. Independent box bounds: |beta|≤1/10 outcome unit/day, |a_j|≤1/2 unit for each weekday; carry-over gamma bound0 with lag1, bound1/2 with lag1, or bound1/2 with lag3. These invented bounds are not health effect estimates. No residual noise in the endpoint. Offset and tau cancel from bias.
+
+Weights w_d = z_d/n1 - (1-z_d)/n0 on observed days, zero otherwise. Coefficients c = [sum(w*d), seven sum(w*weekday indicator), sum(w*L)]. Sharp maximum absolute bias B = |c_time|/10 + sum|c_weekday|/2 + carry_bound*|c_lag|. Construct attaining positive-bias witness by setting each nuisance coefficient to bound*sign(c), sign(0)=0. Negative witness is its sign reversal. Do not call this interval a confidence interval. Save exact rational coefficients, component contributions and witness daily outcomes at alpha=tau=0.
+
+Primary endpoint: paired strict-lower/equal/higher B of robust limited-swaps plan versus weekday-first control under exactly the same feasible set. Exact Fraction comparisons, no numerical tolerance. Secondary: B versus original, changed days, optimal ties, remaining gap to unrestricted oracle; potential loss on individual nuisance components. A positive result requires lower in at least one context and no larger B (the latter follows optimization and is a consistency check); all ties is a null result. No statistical inference or population generalization; repeated source structures and chosen bounds are descriptive finite cases.
+
+## Policies and fair constraints
+
+Original calendar always feasible. Enumerate every balanced14bit calendar (3,432 before locks/masks/budget). Candidate list sorted by bit string ascending. Limited feasible set: same endpoint assignments, seven total1s, original observed1count, Hamming distance≤budget. Original, weekday-first control, and robust method all preserve these constraints. Weekday-first chooses lexicographic minimum (sum absolute weekday coefficients, absolute time coefficient, changed days, bit string), deliberately omitting carry-over. Robust chooses (B, changed days, bit string). Oracle chooses same robust criterion with budget14 and identical locks/observed count, labeled extra flexibility, not matched method. Save feasible count, tie count at primary criterion, selected string and complete receipts. Any speed comparison is unclaimed; exhaustive search is allowed locally.
+
+## Validation, stop and reporting
+
+Input generator and protocol hashes written to seal.json before scorer exists/runs. One exhaustive production run; save raw JSON, environment, actual command/timing. Independently written checker uses integer common-denominator weights and direct daily response simulation at all nuisance-box corners(2^9=512, zero bounds may repeat) to validate sharp bound/witness, and independently enumerates bitmask candidates to verify feasible set, every policy optimum, tie counts and tie breaks. At least six hand-derived known cases; malformed inputs; planted corruptions of lag, mask, denominator, locks, selected optimum and witness; complement and offset/scale properties when their assumptions hold. Replay must match byte-for-byte. Keep first failures; amend only transparently. No adaptive outcome tuning, no extra cohorts after looking. Stop on all108 contexts and prescribed controls/checks; do not spend effort on model APIs, participant records or a clinical trial.
+
+## Interpretation
+
+This targets one simplified analysis suggested by example plans; the paper also permits graphs, adaptation exclusion and other analysis. It is not a refutation of phase designs, their carry-over rationale, the rubric, or the reported participant comparison. Limited-swaps plans may be inappropriate if effects need longer phases; carry-over model is fixed linear, not universal. Model misspecification, adherence, autocorrelation, unknown lag, washout, clinical safety, actual randomization and outcome uncertainty are untested. The app will show these assumptions beside each result and will use neutral A/B assignments without recommending health interventions.

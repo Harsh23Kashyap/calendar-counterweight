@@ -1,0 +1,9 @@
+{
+  "sealed_at": "2026-12-08T04:56:03.836485+00:00",
+  "before_scoring": true,
+  "files": {
+    "PROTOCOL.md": "1057e5ca16a097e7a257574430f57febedd2bb02177c87b25b19413415185125",
+    "research/generate_inputs.py": "2960f751312a437da96e12dac588e1f5703f523f974b9eb0d53522d7f0e81b8d",
+    "inputs/cohort.json": "8e66538822d606991d73777166b661853375fc6bf7fd92ef08f1581c5609bd56"
+  }
+}
