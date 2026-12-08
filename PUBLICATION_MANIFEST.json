@@ -13,8 +13,8 @@
       "sha256": "f224b83806c17b1019c35794cab15d877336aac7564d93f0e91dbc2f9bc90307"
     },
     "DEVIATIONS.md": {
-      "bytes": 1507,
-      "sha256": "21937536cef5efd95ef025bfcec99b5eb30e873a5b4346ed73ec23463700cbe0"
+      "bytes": 1882,
+      "sha256": "498b9e22e6672755a399462f5ac04354329eac9591eafbb641d5ecd1664f3dee"
     },
     "FINDINGS.md": {
       "bytes": 4967,
@@ -33,8 +33,8 @@
       "sha256": "1057e5ca16a097e7a257574430f57febedd2bb02177c87b25b19413415185125"
     },
     "QA.md": {
-      "bytes": 2590,
-      "sha256": "ad62ab78ff8a6068c9b2453513a9268f419f1d13e0c91523f89929b871ba0786"
+      "bytes": 2965,
+      "sha256": "03b16bcb73cf3a5502d143ec80d691192d54a1e5a34192493bc95bdac786c542"
     },
     "README.md": {
       "bytes": 2848,
@@ -57,8 +57,8 @@
       "sha256": "1fddf2e69ddf8a82f32d6118a93f99d97574397f9b414e3da6c9539d249df857"
     },
     "research/controls.py": {
-      "bytes": 4879,
-      "sha256": "4f08ff718a3896bf99e151bc03dd850ee55778e4778375b93ab6f359fd0b868a"
+      "bytes": 4918,
+      "sha256": "c2c5ad811cf89952dbe2b425ec57e74ec0de4579825433a8bc2659aacd2729c7"
     },
     "research/generate_inputs.py": {
       "bytes": 1020,

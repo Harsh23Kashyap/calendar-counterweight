@@ -45,4 +45,5 @@ for c,r in zip(cohort['contexts'],raw['records']):
   nxt=raw['records'][c['id']];assert F(nxt['receipts']['robust']['bound'])<=F(r['receipts']['robust']['bound']);properties['budget_nesting']+=1
 before=(ROOT/'results/study.json').read_bytes();start=time.perf_counter();run=subprocess.run([sys.executable,str(ROOT/'research/study.py')],capture_output=True,text=True);elapsed=time.perf_counter()-start;assert run.returncode==0 and before==(ROOT/'results/study.json').read_bytes()
 out=dict(known=known,mutants=mutants,malformed=invalid,properties=properties,replay=dict(byte_identical=True,elapsed_seconds=elapsed,sha256=hashlib.sha256(before).hexdigest()),note='Production and independent checker first runs passed. First hand-derived dairy known-case expectation omitted weekday imbalance; corrected from11/70, then31/70, to51/70, with failure/script retained. No result/input/protocol change. Malformed/mutant rejections are deliberate controls.')
+(ROOT/'analysis').mkdir(exist_ok=True)
 (ROOT/'results/controls.json').write_text(json.dumps(out,indent=2)+'\n');(ROOT/'analysis/replay.log').write_text(run.stdout+run.stderr);print(json.dumps(out,indent=2))

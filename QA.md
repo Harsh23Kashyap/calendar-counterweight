@@ -13,3 +13,5 @@ Actual QA-only data 503 and corrupted-SHA responses show errors, hide unchecked 
 ## Limits
 
 No spoken reader, OS reduced-motion switch, full keyboard journey or independent usability study. Reduced-motion/print CSS exists; no autoplay. Phone table and visual checks do not prove screen-reader behavior. Performance report, public deployment/artifact/hosted-byte checks and fresh hosted UI/export remain separate publication gates and are not implied by this local QA checkpoint. Preserve those exact-head records separately.
+
+First public deployment run47992721679 passed the independent arithmetic checks and replay, then failed writing analysis/replay.log because the excluded scratch directory did not exist in the clean checkout. The controls script now creates that scratch directory before writing. No sealed input, raw result or website calculation changed. Failed run log retained privately.
