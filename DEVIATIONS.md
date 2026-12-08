@@ -1,0 +1,7 @@
+# Retained corrections and limits
+
+Protocol, generator and inputs were frozen before scoring and have not changed. Raw study SHA256 be 26 e 58 f 592 ffcfede 03 ee 3 ebea 8668464 a 99 a 0546 af 2 cdff 1 e 89308096260 b 2. Production and independent checker first runs agreed.
+
+During hand-derived known-case validation, the dairy-example expectation 11/70 omitted weekday imbalance. An attempted correction 31/70 counted only half of it. Two successive assertions failed, with both first controls scripts and a failure note retained privately. Correct expectation 51/70 includes four weekday coefficients of magnitude 2/7: Wednesday and Friday both intervention, Thursday and Saturday both comparison across the two weeks. Weekday contribution 4/7 plus trend 11/70 gives 51/70. Previous-day coefficient is-5/7. Only the known-case expectation changed; raw study, source schedules, sealed inputs and protocol did not. All six final known cases pass.
+
+First UI review found phone cell-label, caption and signed-axis clipping; corrected and rechecked. First accessibility scan found a nested aside landmark; corrected to an ordinary presentation block and all six final scans passed with contrast incompletes retained. Browser zoom shortcut did not produce observed zoom, so actual 200%zoom is unverified. Direct downloads of five supplementary PDFs returned 403; their extracted text was read fully but original layout remains unverified. No participant/model/clinical replication or novel-optimization claim.
