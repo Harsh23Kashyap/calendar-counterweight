@@ -1,0 +1,8 @@
+{
+  "contexts": 108,
+  "selected_receipts": 432,
+  "all_policy_optima_ties_constraints_and_saved_fields_checked": true,
+  "corner_response_evaluations": 221184,
+  "summary_exact_match": true,
+  "method": "independent integer bitmask enumeration and direct daily response simulation of all512 box corners per receipt"
+}

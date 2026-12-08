@@ -1,0 +1,113 @@
+{
+  "known": [
+    {
+      "anchor": "phase",
+      "profile": "one-day",
+      "expected_bound": "37/35",
+      "passed": true
+    },
+    {
+      "anchor": "alternating",
+      "profile": "one-day",
+      "expected_bound": "3/5",
+      "passed": true
+    },
+    {
+      "anchor": "phase",
+      "profile": "no-carry",
+      "expected_bound": "7/10",
+      "passed": true
+    },
+    {
+      "anchor": "alternating",
+      "profile": "no-carry",
+      "expected_bound": "1/10",
+      "passed": true
+    },
+    {
+      "anchor": "dairy-example",
+      "profile": "no-carry",
+      "expected_bound": "51/70",
+      "passed": true
+    },
+    {
+      "case": "complemented complete phase, no carry",
+      "expected_bound": "7/10",
+      "passed": true
+    }
+  ],
+  "mutants": [
+    {
+      "field": "lag_values",
+      "rejected": true
+    },
+    {
+      "field": "weights",
+      "rejected": true
+    },
+    {
+      "field": "coefficients",
+      "rejected": true
+    },
+    {
+      "field": "attaining_outcomes",
+      "rejected": true
+    },
+    {
+      "field": "attaining_nuisance",
+      "rejected": true
+    },
+    {
+      "field": "feasible_count",
+      "rejected": true
+    },
+    {
+      "field": "selected_schedule",
+      "rejected": true
+    }
+  ],
+  "malformed": [
+    {
+      "field": "schedule",
+      "rejected": true
+    },
+    {
+      "field": "lag",
+      "rejected": true
+    },
+    {
+      "field": "budget",
+      "rejected": true
+    },
+    {
+      "field": "observed",
+      "rejected": true
+    },
+    {
+      "field": "observed",
+      "rejected": true
+    },
+    {
+      "field": "locked",
+      "rejected": true
+    },
+    {
+      "field": "bounds",
+      "rejected": true
+    }
+  ],
+  "properties": {
+    "time_origin": 432,
+    "weekday_relabel": 432,
+    "outcome_scale": 432,
+    "offset": 432,
+    "complement_no_carry": 144,
+    "budget_nesting": 72
+  },
+  "replay": {
+    "byte_identical": true,
+    "elapsed_seconds": 3.1473433339997428,
+    "sha256": "be26e58f592ffcfede03ee3ebea8668464a99a0546af2cdff1e89308096260b2"
+  },
+  "note": "Production and independent checker first runs passed. First hand-derived dairy known-case expectation omitted weekday imbalance; corrected from11/70, then31/70, to51/70, with failure/script retained. No result/input/protocol change. Malformed/mutant rejections are deliberate controls."
+}
